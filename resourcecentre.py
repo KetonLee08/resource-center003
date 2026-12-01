@@ -118,7 +118,7 @@ def go():
             print("==============================================")
             print("Return an item")
             print("==============================================")
-            print("\nItem types:")
+            print("Item types:")
             print("1. Digital Camera")
             print("2. Laptop")
             t = int(input("Enter option to select item type >"))
